@@ -1,0 +1,3750 @@
+{
+  "mapping": {
+    "千代田区": {
+      "麹町": [
+        {
+          "station": "麹町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "一番町": [
+        {
+          "station": "麹町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "二番町": [
+        {
+          "station": "麹町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "三番町": [
+        {
+          "station": "麹町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "四番町": [
+        {
+          "station": "麹町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "五番町": [
+        {
+          "station": "麹町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "六番町": [
+        {
+          "station": "麹町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "平河町": [
+        {
+          "station": "麹町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "番町": [
+        {
+          "station": "麹町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "九段北": [
+        {
+          "station": "麹町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "九段南": [
+        {
+          "station": "麹町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "紀尾井町": [
+        {
+          "station": "麹町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "富士見": [
+        {
+          "station": "麹町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "飯田橋": [
+        {
+          "station": "麹町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "神田": [
+        {
+          "station": "神田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "内神田": [
+        {
+          "station": "神田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "外神田": [
+        {
+          "station": "神田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "鍛冶町": [
+        {
+          "station": "神田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "岩本町": [
+        {
+          "station": "神田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東神田": [
+        {
+          "station": "神田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "神田佐久間町": [
+        {
+          "station": "神田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "神田練塀町": [
+        {
+          "station": "神田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "丸の内": [
+        {
+          "station": "丸の内消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大手町": [
+        {
+          "station": "丸の内消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "有楽町": [
+        {
+          "station": "丸の内消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "内幸町": [
+        {
+          "station": "丸の内消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "霞が関": [
+        {
+          "station": "丸の内消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "永田町": [
+        {
+          "station": "丸の内消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "日比谷公園": [
+        {
+          "station": "丸の内消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "中央区": {
+      "京橋": [
+        {
+          "station": "京橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "銀座": [
+        {
+          "station": "京橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "築地": [
+        {
+          "station": "京橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "八重洲": [
+        {
+          "station": "京橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "日本橋": [
+        {
+          "station": "日本橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "室町": [
+        {
+          "station": "日本橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "本町": [
+        {
+          "station": "日本橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "小伝馬町": [
+        {
+          "station": "日本橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "人形町": [
+        {
+          "station": "日本橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "浜町": [
+        {
+          "station": "日本橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "箱崎町": [
+        {
+          "station": "日本橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "茅場町": [
+        {
+          "station": "日本橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "新富": [
+        {
+          "station": "京橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "明石町": [
+        {
+          "station": "京橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "勝どき": [
+        {
+          "station": "京橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "月島": [
+        {
+          "station": "京橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "晴海": [
+        {
+          "station": "京橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "佃": [
+        {
+          "station": "京橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "港区": {
+      "麻布": [
+        {
+          "station": "麻布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "元麻布": [
+        {
+          "station": "麻布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西麻布": [
+        {
+          "station": "麻布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南麻布": [
+        {
+          "station": "麻布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "六本木": [
+        {
+          "station": "麻布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "麻布十番": [
+        {
+          "station": "麻布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "赤坂": [
+        {
+          "station": "赤坂消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "青山": [
+        {
+          "station": "赤坂消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "北青山": [
+        {
+          "station": "赤坂消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南青山": [
+        {
+          "station": "赤坂消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "芝": [
+        {
+          "station": "芝消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "芝公園": [
+        {
+          "station": "芝消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "浜松町": [
+        {
+          "station": "芝消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "海岸": [
+        {
+          "station": "芝消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "芝浦": [
+        {
+          "station": "高輪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "港南": [
+        {
+          "station": "高輪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "品川": [
+        {
+          "station": "高輪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "三田": [
+        {
+          "station": "高輪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "白金": [
+        {
+          "station": "高輪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "白金台": [
+        {
+          "station": "高輪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "高輪": [
+        {
+          "station": "高輪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東麻布": [
+        {
+          "station": "麻布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "虎ノ門": [
+        {
+          "station": "芝消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西新橋": [
+        {
+          "station": "芝消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "新橋": [
+        {
+          "station": "芝消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "新宿区": {
+      "四谷": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "四谷1丁目": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "四谷2丁目": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "四谷3丁目": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "四谷4丁目": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "四谷三栄町": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "四谷本塩町": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "左門町": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "須賀町": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "若葉": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "信濃町": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "内藤町": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "新宿1丁目": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "新宿2丁目": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "荒木町": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "舟町": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "愛住町": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大京町": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南元町": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "霞ヶ丘町": [
+        {
+          "station": "四谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "市谷": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "払方町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "袋町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "横寺町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "天神町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "矢来町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "中里町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "箪笥町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "弁天町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "若宮町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "神楽坂": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "神楽町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "細工町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "赤城元町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "白銀町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "肴町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "本多横町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "榎町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "筑土八幡町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "津久戸町": [
+        {
+          "station": "牛込消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "新宿3丁目": [
+        {
+          "station": "新宿消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "新宿4丁目": [
+        {
+          "station": "新宿消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "新宿5丁目": [
+        {
+          "station": "新宿消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "新宿6丁目": [
+        {
+          "station": "新宿消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "新宿7丁目": [
+        {
+          "station": "新宿消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西新宿": [
+        {
+          "station": "新宿消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "北新宿": [
+        {
+          "station": "新宿消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "歌舞伎町": [
+        {
+          "station": "新宿消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大久保": [
+        {
+          "station": "新宿消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "百人町": [
+        {
+          "station": "新宿消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "戸山": [
+        {
+          "station": "新宿消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "高田馬場": [
+        {
+          "station": "新宿消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "文京区": {
+      "本郷": [
+        {
+          "station": "本郷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "湯島": [
+        {
+          "station": "本郷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "本駒込": [
+        {
+          "station": "本郷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "向丘": [
+        {
+          "station": "本郷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "弥生": [
+        {
+          "station": "本郷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "根津": [
+        {
+          "station": "本郷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "千駄木": [
+        {
+          "station": "本郷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "白山": [
+        {
+          "station": "小石川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "小石川": [
+        {
+          "station": "小石川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "春日": [
+        {
+          "station": "小石川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "水道": [
+        {
+          "station": "小石川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "関口": [
+        {
+          "station": "小石川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "目白台": [
+        {
+          "station": "小石川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "音羽": [
+        {
+          "station": "小石川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大塚": [
+        {
+          "station": "小石川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "茗荷谷": [
+        {
+          "station": "小石川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "台東区": {
+      "上野": [
+        {
+          "station": "上野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上野公園": [
+        {
+          "station": "上野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東上野": [
+        {
+          "station": "上野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "池之端": [
+        {
+          "station": "上野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "谷中": [
+        {
+          "station": "上野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "根岸": [
+        {
+          "station": "上野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "下谷": [
+        {
+          "station": "上野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "入谷": [
+        {
+          "station": "上野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "竜泉": [
+        {
+          "station": "上野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "千束": [
+        {
+          "station": "上野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "浅草": [
+        {
+          "station": "浅草消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "花川戸": [
+        {
+          "station": "浅草消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "駒形": [
+        {
+          "station": "浅草消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "寿": [
+        {
+          "station": "浅草消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "橋場": [
+        {
+          "station": "浅草消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "今戸": [
+        {
+          "station": "浅草消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "清川": [
+        {
+          "station": "浅草消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "日本堤": [
+        {
+          "station": "日本堤消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東浅草": [
+        {
+          "station": "日本堤消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "松が谷": [
+        {
+          "station": "浅草消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西浅草": [
+        {
+          "station": "浅草消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "墨田区": {
+      "本所": [
+        {
+          "station": "本所消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "横川": [
+        {
+          "station": "本所消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "錦糸": [
+        {
+          "station": "本所消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "江東橋": [
+        {
+          "station": "本所消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "太平": [
+        {
+          "station": "本所消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "緑": [
+        {
+          "station": "本所消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "石原": [
+        {
+          "station": "本所消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東駒形": [
+        {
+          "station": "本所消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "吾妻橋": [
+        {
+          "station": "向島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "向島": [
+        {
+          "station": "向島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "押上": [
+        {
+          "station": "向島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "業平": [
+        {
+          "station": "向島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "立花": [
+        {
+          "station": "向島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "八広": [
+        {
+          "station": "向島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "堤通": [
+        {
+          "station": "向島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "墨田": [
+        {
+          "station": "向島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東墨田": [
+        {
+          "station": "向島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "江東区": {
+      "深川": [
+        {
+          "station": "深川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "木場": [
+        {
+          "station": "深川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東陽": [
+        {
+          "station": "深川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "塩浜": [
+        {
+          "station": "深川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "永代": [
+        {
+          "station": "深川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "門前仲町": [
+        {
+          "station": "深川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "富岡": [
+        {
+          "station": "深川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "佐賀": [
+        {
+          "station": "深川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "三好": [
+        {
+          "station": "深川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "白河": [
+        {
+          "station": "深川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "亀戸": [
+        {
+          "station": "城東消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大島": [
+        {
+          "station": "城東消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "北砂": [
+        {
+          "station": "城東消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南砂": [
+        {
+          "station": "城東消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東砂": [
+        {
+          "station": "城東消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "砂町": [
+        {
+          "station": "城東消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "江東橋": [
+        {
+          "station": "城東消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "品川区": {
+      "北品川": [
+        {
+          "station": "品川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東品川": [
+        {
+          "station": "品川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南品川": [
+        {
+          "station": "品川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西品川": [
+        {
+          "station": "品川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "広町": [
+        {
+          "station": "品川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東大井": [
+        {
+          "station": "大井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西大井": [
+        {
+          "station": "大井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南大井": [
+        {
+          "station": "大井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大井": [
+        {
+          "station": "大井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "二葉": [
+        {
+          "station": "大井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "中延": [
+        {
+          "station": "荏原消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "豊町": [
+        {
+          "station": "荏原消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "旗の台": [
+        {
+          "station": "荏原消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "荏原": [
+        {
+          "station": "荏原消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西中延": [
+        {
+          "station": "荏原消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "小山": [
+        {
+          "station": "荏原消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "戸越": [
+        {
+          "station": "荏原消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "目黒区": {
+      "目黒": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上目黒": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "中目黒": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "青葉台": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "駒場": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大橋": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東山": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "三田": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "碑文谷": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "鷹番": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "五本木": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "原町": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "洗足": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "平町": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "緑が丘": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "八雲": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "柿の木坂": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "自由が丘": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "中根": [
+        {
+          "station": "目黒消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "大田区": {
+      "大森北": [
+        {
+          "station": "大森消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大森中": [
+        {
+          "station": "大森消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大森南": [
+        {
+          "station": "大森消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大森西": [
+        {
+          "station": "大森消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大森東": [
+        {
+          "station": "大森消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "山王": [
+        {
+          "station": "大森消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "中央": [
+        {
+          "station": "大森消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南馬込": [
+        {
+          "station": "大森消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "北馬込": [
+        {
+          "station": "大森消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西馬込": [
+        {
+          "station": "大森消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東馬込": [
+        {
+          "station": "大森消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "池上": [
+        {
+          "station": "大森消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "蒲田": [
+        {
+          "station": "蒲田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西蒲田": [
+        {
+          "station": "蒲田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東蒲田": [
+        {
+          "station": "蒲田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南蒲田": [
+        {
+          "station": "蒲田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "蒲田本町": [
+        {
+          "station": "蒲田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "糀谷": [
+        {
+          "station": "蒲田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "羽田": [
+        {
+          "station": "蒲田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "羽田旭町": [
+        {
+          "station": "蒲田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "田園調布": [
+        {
+          "station": "田園調布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "田園調布南": [
+        {
+          "station": "田園調布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "田園調布本町": [
+        {
+          "station": "田園調布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "鵜の木": [
+        {
+          "station": "田園調布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "久が原": [
+        {
+          "station": "田園調布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "千鳥": [
+        {
+          "station": "田園調布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上池台": [
+        {
+          "station": "田園調布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "石川町": [
+        {
+          "station": "田園調布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "雪谷大塚町": [
+        {
+          "station": "田園調布消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "矢口": [
+        {
+          "station": "矢口消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "下丸子": [
+        {
+          "station": "矢口消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "多摩川": [
+        {
+          "station": "矢口消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "新蒲田": [
+        {
+          "station": "蒲田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "世田谷区": {
+      "世田谷": [
+        {
+          "station": "世田谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "若林": [
+        {
+          "station": "世田谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "太子堂": [
+        {
+          "station": "世田谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "三軒茶屋": [
+        {
+          "station": "世田谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "下馬": [
+        {
+          "station": "世田谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上馬": [
+        {
+          "station": "世田谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "弦巻": [
+        {
+          "station": "世田谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "野沢": [
+        {
+          "station": "世田谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "深沢": [
+        {
+          "station": "世田谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "駒沢": [
+        {
+          "station": "世田谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "駒沢公園": [
+        {
+          "station": "世田谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "玉川": [
+        {
+          "station": "玉川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "等々力": [
+        {
+          "station": "玉川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "中町": [
+        {
+          "station": "玉川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上野毛": [
+        {
+          "station": "玉川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "瀬田": [
+        {
+          "station": "玉川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "玉堤": [
+        {
+          "station": "玉川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東玉川": [
+        {
+          "station": "玉川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "奥沢": [
+        {
+          "station": "玉川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "尾山台": [
+        {
+          "station": "玉川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "成城": [
+        {
+          "station": "成城消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "砧": [
+        {
+          "station": "成城消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "砧公園": [
+        {
+          "station": "成城消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "喜多見": [
+        {
+          "station": "成城消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "宇奈根": [
+        {
+          "station": "成城消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大蔵": [
+        {
+          "station": "成城消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "鎌田": [
+        {
+          "station": "成城消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "北沢": [
+        {
+          "station": "世田谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "代沢": [
+        {
+          "station": "世田谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "池尻": [
+        {
+          "station": "世田谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "渋谷区": {
+      "渋谷": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "道玄坂": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "桜丘町": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "円山町": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南平台町": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "鶯谷町": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "神宮前": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "原宿": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "神南": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "富ケ谷": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "代々木": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上原": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西原": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大山町": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "元代々木町": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "恵比寿": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "広尾": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "松濤": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "鉢山町": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "猿楽町": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "代官山町": [
+        {
+          "station": "渋谷消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "中野区": {
+      "中野": [
+        {
+          "station": "中野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東中野": [
+        {
+          "station": "中野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "本町": [
+        {
+          "station": "中野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "弥生町": [
+        {
+          "station": "中野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大和町": [
+        {
+          "station": "中野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "若宮": [
+        {
+          "station": "中野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "白鷺": [
+        {
+          "station": "中野消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "江古田": [
+        {
+          "station": "野方消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "野方": [
+        {
+          "station": "野方消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上高田": [
+        {
+          "station": "野方消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "新井": [
+        {
+          "station": "野方消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "松が丘": [
+        {
+          "station": "野方消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "沼袋": [
+        {
+          "station": "野方消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "鷺宮": [
+        {
+          "station": "野方消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上鷺宮": [
+        {
+          "station": "野方消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "杉並区": {
+      "高円寺北": [
+        {
+          "station": "杉並消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "高円寺南": [
+        {
+          "station": "杉並消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "阿佐谷北": [
+        {
+          "station": "杉並消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "阿佐谷南": [
+        {
+          "station": "杉並消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "天沼": [
+        {
+          "station": "杉並消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "成田東": [
+        {
+          "station": "杉並消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "成田西": [
+        {
+          "station": "杉並消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "方南町": [
+        {
+          "station": "杉並消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "梅里": [
+        {
+          "station": "杉並消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "和田": [
+        {
+          "station": "杉並消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "永福町": [
+        {
+          "station": "杉並消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大宮": [
+        {
+          "station": "杉並消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "荻窪": [
+        {
+          "station": "荻窪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西荻北": [
+        {
+          "station": "荻窪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西荻南": [
+        {
+          "station": "荻窪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "今川": [
+        {
+          "station": "荻窪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "桃井": [
+        {
+          "station": "荻窪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "宮前": [
+        {
+          "station": "荻窪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "清水": [
+        {
+          "station": "荻窪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "下井草": [
+        {
+          "station": "荻窪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上井草": [
+        {
+          "station": "荻窪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "井草": [
+        {
+          "station": "荻窪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "松庵": [
+        {
+          "station": "荻窪消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "豊島区": {
+      "池袋": [
+        {
+          "station": "池袋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西池袋": [
+        {
+          "station": "池袋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東池袋": [
+        {
+          "station": "池袋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南池袋": [
+        {
+          "station": "池袋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "北池袋": [
+        {
+          "station": "池袋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "要町": [
+        {
+          "station": "池袋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "千早": [
+        {
+          "station": "池袋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "高松": [
+        {
+          "station": "池袋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "長崎": [
+        {
+          "station": "池袋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上池袋": [
+        {
+          "station": "池袋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "目白": [
+        {
+          "station": "豊島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "雑司が谷": [
+        {
+          "station": "豊島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南長崎": [
+        {
+          "station": "豊島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西巣鴨": [
+        {
+          "station": "豊島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "巣鴨": [
+        {
+          "station": "豊島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上駒込": [
+        {
+          "station": "豊島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "駒込": [
+        {
+          "station": "豊島消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "北区": {
+      "王子": [
+        {
+          "station": "王子消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "王子本町": [
+        {
+          "station": "王子消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "豊島": [
+        {
+          "station": "王子消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "中十条": [
+        {
+          "station": "王子消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "十条仲原": [
+        {
+          "station": "王子消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "十条台": [
+        {
+          "station": "王子消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東十条": [
+        {
+          "station": "王子消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "堀船": [
+        {
+          "station": "王子消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "岸町": [
+        {
+          "station": "王子消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上中里": [
+        {
+          "station": "滝野川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "滝野川": [
+        {
+          "station": "滝野川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "田端": [
+        {
+          "station": "滝野川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "田端新町": [
+        {
+          "station": "滝野川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西が丘": [
+        {
+          "station": "滝野川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "赤羽": [
+        {
+          "station": "滝野川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "赤羽北": [
+        {
+          "station": "滝野川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "赤羽西": [
+        {
+          "station": "滝野川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "赤羽台": [
+        {
+          "station": "滝野川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "志茂": [
+        {
+          "station": "滝野川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "神谷": [
+        {
+          "station": "滝野川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "岩淵町": [
+        {
+          "station": "滝野川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "荒川区": {
+      "荒川": [
+        {
+          "station": "荒川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "町屋": [
+        {
+          "station": "荒川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東日暮里": [
+        {
+          "station": "荒川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西日暮里": [
+        {
+          "station": "荒川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "日暮里": [
+        {
+          "station": "荒川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南千住": [
+        {
+          "station": "荒川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "三河島": [
+        {
+          "station": "荒川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東尾久": [
+        {
+          "station": "荒川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西尾久": [
+        {
+          "station": "荒川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "板橋区": {
+      "板橋": [
+        {
+          "station": "板橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大山東町": [
+        {
+          "station": "板橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大山西町": [
+        {
+          "station": "板橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大山金井町": [
+        {
+          "station": "板橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "仲町": [
+        {
+          "station": "板橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "常盤台": [
+        {
+          "station": "板橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "向原": [
+        {
+          "station": "板橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "幸町": [
+        {
+          "station": "板橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "氷川町": [
+        {
+          "station": "板橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "中丸町": [
+        {
+          "station": "板橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "小茂根": [
+        {
+          "station": "板橋消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "志村": [
+        {
+          "station": "志村消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "小豆沢": [
+        {
+          "station": "志村消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "蓮根": [
+        {
+          "station": "志村消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "坂下": [
+        {
+          "station": "志村消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東坂下": [
+        {
+          "station": "志村消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "高島平": [
+        {
+          "station": "志村消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "新河岸": [
+        {
+          "station": "志村消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "舟渡": [
+        {
+          "station": "志村消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西台": [
+        {
+          "station": "志村消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "前野町": [
+        {
+          "station": "志村消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "相生町": [
+        {
+          "station": "志村消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "練馬区": {
+      "練馬": [
+        {
+          "station": "練馬消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "豊玉北": [
+        {
+          "station": "練馬消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "豊玉南": [
+        {
+          "station": "練馬消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "豊玉中": [
+        {
+          "station": "練馬消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "小竹町": [
+        {
+          "station": "練馬消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "桜台": [
+        {
+          "station": "練馬消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "旭丘": [
+        {
+          "station": "練馬消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "春日町": [
+        {
+          "station": "光が丘消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "北町": [
+        {
+          "station": "練馬消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "田柄": [
+        {
+          "station": "練馬消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "平和台": [
+        {
+          "station": "練馬消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "錦": [
+        {
+          "station": "練馬消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "中村": [
+        {
+          "station": "練馬消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "中村北": [
+        {
+          "station": "練馬消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "中村南": [
+        {
+          "station": "練馬消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "石神井台": [
+        {
+          "station": "石神井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "石神井町": [
+        {
+          "station": "石神井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "関町北": [
+        {
+          "station": "石神井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "関町南": [
+        {
+          "station": "石神井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上石神井": [
+        {
+          "station": "石神井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上石神井南町": [
+        {
+          "station": "石神井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "下石神井": [
+        {
+          "station": "石神井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西石神井": [
+        {
+          "station": "石神井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "谷原": [
+        {
+          "station": "石神井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "三原台": [
+        {
+          "station": "石神井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大泉町": [
+        {
+          "station": "石神井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "大泉学園町": [
+        {
+          "station": "石神井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東大泉": [
+        {
+          "station": "石神井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西大泉": [
+        {
+          "station": "石神井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "光が丘": [
+        {
+          "station": "光が丘消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "土支田": [
+        {
+          "station": "光が丘消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "足立区": {
+      "千住": [
+        {
+          "station": "千住消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "千住東": [
+        {
+          "station": "千住消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "千住西": [
+        {
+          "station": "千住消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "千住南": [
+        {
+          "station": "千住消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "千住中居町": [
+        {
+          "station": "千住消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "千住旭町": [
+        {
+          "station": "千住消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "千住曙町": [
+        {
+          "station": "千住消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "千住寿町": [
+        {
+          "station": "千住消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "千住緑町": [
+        {
+          "station": "千住消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "千住桜木": [
+        {
+          "station": "千住消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "足立": [
+        {
+          "station": "足立消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "梅田": [
+        {
+          "station": "足立消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "関原": [
+        {
+          "station": "足立消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西新井": [
+        {
+          "station": "西新井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西新井栄町": [
+        {
+          "station": "西新井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西新井本町": [
+        {
+          "station": "西新井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "江北": [
+        {
+          "station": "西新井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "鹿浜": [
+        {
+          "station": "西新井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "入谷": [
+        {
+          "station": "西新井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "扇": [
+        {
+          "station": "西新井消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "加賀": [
+        {
+          "station": "足立消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "伊興": [
+        {
+          "station": "足立消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "竹の塚": [
+        {
+          "station": "足立消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東伊興": [
+        {
+          "station": "足立消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "六月": [
+        {
+          "station": "足立消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "葛飾区": {
+      "金町": [
+        {
+          "station": "金町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東金町": [
+        {
+          "station": "金町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "水元": [
+        {
+          "station": "金町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西水元": [
+        {
+          "station": "金町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "鎌倉": [
+        {
+          "station": "金町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "柴又": [
+        {
+          "station": "金町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "高砂": [
+        {
+          "station": "金町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "亀有": [
+        {
+          "station": "金町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "お花茶屋": [
+        {
+          "station": "金町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "白鳥": [
+        {
+          "station": "金町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "青戸": [
+        {
+          "station": "金町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東堀切": [
+        {
+          "station": "金町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "堀切": [
+        {
+          "station": "金町消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "四つ木": [
+        {
+          "station": "本田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "立石": [
+        {
+          "station": "本田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東立石": [
+        {
+          "station": "本田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西立石": [
+        {
+          "station": "本田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "細田": [
+        {
+          "station": "本田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "宝町": [
+        {
+          "station": "本田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西亀有": [
+        {
+          "station": "本田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "奥戸": [
+        {
+          "station": "本田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "新宿": [
+        {
+          "station": "本田消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    },
+    "江戸川区": {
+      "江戸川": [
+        {
+          "station": "江戸川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "中央": [
+        {
+          "station": "江戸川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西瑞江": [
+        {
+          "station": "江戸川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東瑞江": [
+        {
+          "station": "江戸川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "瑞江": [
+        {
+          "station": "江戸川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "篠崎町": [
+        {
+          "station": "江戸川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南篠崎町": [
+        {
+          "station": "江戸川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "上篠崎": [
+        {
+          "station": "江戸川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "鹿骨": [
+        {
+          "station": "江戸川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "春江町": [
+        {
+          "station": "江戸川消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "小岩": [
+        {
+          "station": "小岩消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西小岩": [
+        {
+          "station": "小岩消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東小岩": [
+        {
+          "station": "小岩消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南小岩": [
+        {
+          "station": "小岩消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "北小岩": [
+        {
+          "station": "小岩消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "松江": [
+        {
+          "station": "小岩消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東松本": [
+        {
+          "station": "小岩消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "葛西": [
+        {
+          "station": "葛西消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "東葛西": [
+        {
+          "station": "葛西消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "西葛西": [
+        {
+          "station": "葛西消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "南葛西": [
+        {
+          "station": "葛西消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "中葛西": [
+        {
+          "station": "葛西消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "北葛西": [
+        {
+          "station": "葛西消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ],
+      "臨海町": [
+        {
+          "station": "葛西消防署",
+          "rule": "all",
+          "note": ""
+        }
+      ]
+    }
+  },
+  "defaults": {
+    "千代田区": "麹町消防署",
+    "中央区": "京橋消防署",
+    "港区": "麻布消防署",
+    "新宿区": "新宿消防署",
+    "文京区": "本郷消防署",
+    "台東区": "上野消防署",
+    "墨田区": "本所消防署",
+    "江東区": "深川消防署",
+    "品川区": "品川消防署",
+    "目黒区": "目黒消防署",
+    "大田区": "大森消防署",
+    "世田谷区": "世田谷消防署",
+    "渋谷区": "渋谷消防署",
+    "中野区": "中野消防署",
+    "杉並区": "杉並消防署",
+    "豊島区": "池袋消防署",
+    "北区": "王子消防署",
+    "荒川区": "荒川消防署",
+    "板橋区": "板橋消防署",
+    "練馬区": "練馬消防署",
+    "足立区": "足立消防署",
+    "葛飾区": "金町消防署",
+    "江戸川区": "江戸川消防署"
+  }
+}
